@@ -1,5 +1,5 @@
 # 强制代理 = GFWList + custom + auto
-# 构建时间: 2026-12-09 05:42 | 条目数: 26284
+# 构建时间: 2026-12-10 09:33 | 条目数: 26284
 +.000webhost.com
 +.01.org
 +.02weqj32.com
@@ -16858,7 +16858,6 @@
 +.nthlink.com
 +.ntl.fyi
 +.ntnews.com.au
-+.ntp-c.colorado.edu
 +.ntp-os01.ocn.ad.jp
 +.ntp-tk01.ocn.ad.jp
 +.ntp-tk02.ocn.ad.jp
@@ -21301,6 +21300,7 @@
 +.stc.com.sa
 +.stcroixmosquito.com
 +.stcroixmosquitoproject.com
++.stdtime.gov.hk
 +.stealthex.io
 +.steam-api.com
 +.steam-chat.com
@@ -22273,9 +22273,13 @@
 +.tiltbrush.com
 +.timdir.com
 +.time-messenger.ru
++.time.chu.nrc.ca
 +.time.com
 +.time.gov
++.time.hko.hk
 +.time.nrc.ca
++.time.smg.gov.mo
++.time.ufe.cz
 +.timefxapp.com
 +.timelinestoryteller.com
 +.timerbank.ru
@@ -23111,10 +23115,6 @@
 +.ustream.tv
 +.usvimosquito.com
 +.usvimosquitoproject.com
-+.ut1-time.colorado.edu
-+.utcnist.colorado.edu
-+.utcnist2.colorado.edu
-+.utcnist3.colorado.edu
 +.utdstc.com
 +.utopianpal.com
 +.uug22.com
