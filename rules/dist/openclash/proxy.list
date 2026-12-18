@@ -1,5 +1,5 @@
 # 强制代理 = GFWList + custom + auto
-# 构建时间: 2026-12-17 01:46 | 条目数: 26297
+# 构建时间: 2026-12-18 00:33 | 条目数: 26309
 +.000webhost.com
 +.01.org
 +.02weqj32.com
@@ -1763,7 +1763,6 @@
 +.anthonycalzadilla.com
 +.anthropic.com
 +.anthropic.team
-+.antigravity.static.usercontent.goog
 +.antiphishing.nl
 +.antiphishing.ru
 +.antiwave.net
@@ -6843,6 +6842,7 @@
 +.disney.io
 +.disney.it
 +.disney.my
++.disney.my.sentry.io
 +.disney.nl
 +.disney.no
 +.disney.ph
@@ -13878,7 +13878,6 @@
 +.lge.co.kr
 +.lge.com
 +.lgecareers.com
-+.lgelectronics.122.2o7.net
 +.lghvac.com
 +.lghvacstory.com
 +.lgrecyclingprogram.com
@@ -15464,6 +15463,7 @@
 +.mobileview.page
 +.mobilevrxxx.com
 +.mobileways.de
++.mobilism.org
 +.mobimon.com.tw
 +.mobmyanmar.com
 +.moby.to
@@ -16242,6 +16242,7 @@
 +.nekora.main.jp
 +.nekoslovakia.net
 +.nekoxxx.com
++.nelreports.net
 +.nenastran.com
 +.nenitas.club
 +.nentindo.net
@@ -17076,14 +17077,19 @@
 +.o-courier.ru
 +.o-uchi.ru
 +.o1158394.ingest.us.sentry.io
++.o207216.ingest.sentry.io
++.o207216.ingest.us.sentry.io
 +.o2action.co.kr
 +.o3.ru
++.o33249.ingest.sentry.io
++.o33249.ingest.us.sentry.io
 +.o365weve-dev.com
 +.o365weve-ppe.com
 +.o365weve.com
 +.o3o.ca
 +.o3t.ru
 +.o3team.ru
++.o4504926511693824.ingest.sentry.io
 +.o7.com
 +.oaistatic.com
 +.oaistatsig.com
@@ -17340,6 +17346,7 @@
 +.open.firstory.me
 +.openai.com
 +.openai.org
++.openaifoundation.org
 +.openaimerge.com
 +.openamt.com
 +.openapiplatform.com
@@ -20109,6 +20116,7 @@
 +.sensualmothers.com
 +.sensueel.net
 +.sentry.dev
++.sentry.popmechanic.ru
 +.senzuritv.net
 +.seo-dash.net
 +.seodirector.ai
@@ -21677,6 +21685,7 @@
 +.t66y.com
 +.taa-usa.org
 +.taaze.tw
++.tabbit.ai
 +.tabooporn.tv
 +.tabooporns.com
 +.tabootube.xxx
@@ -24358,6 +24367,7 @@
 +.webtoons.com
 +.webtoonscorp.com
 +.webtype.com
++.webvisor.org
 +.webwarper.net
 +.wechatlawsuit.com
 +.weebly.com
@@ -25614,6 +25624,7 @@
 +.yamoon.club
 +.yande.re
 +.yandex-bank.net
++.yandex-metrica.ru
 +.yandex-team.com
 +.yandex-team.ru
 +.yandex.aero
@@ -25663,6 +25674,7 @@
 +.yandexdataschool.ru
 +.yandexgo.com
 +.yandexlyceum.ru
++.yandexmetrica.com
 +.yandexwebcache.net
 +.yango-b2b.com
 +.yango-team.com
